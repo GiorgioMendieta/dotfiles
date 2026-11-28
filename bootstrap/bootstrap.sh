@@ -133,7 +133,7 @@ clone_git_checkout() {
   run git clone --depth=1 "$repository" "$destination"
 }
 
-############################################################################################
+########################################################################################################################
 
 # Check for Xcode Command Line Tools before changing any system settings.
 step "Checking Xcode Command Line Tools\n"
@@ -514,6 +514,8 @@ if confirm "Set custom App shortcuts? (Keyboard → Keyboard Shortcuts → App S
   run bash "$DOTFILES/scripts/add-macos-keyboard-shortcuts.sh"
 fi
 
+########################################################################################################################
+
 
 ##############################################
 chapter "Installing CLI utilities"
@@ -583,10 +585,10 @@ chapter "Installing App settings"
 ##############################################
 
 step "Raycast config file"
-echo "Open Raycast > Settings > Advanced > Import/Export > Import and load the file located at $DOTFILES/Apps/Raycast/"
+echo "Open Raycast > Settings > Advanced > Import/Export > Import and load the file located at $DOTFILES/apps/Raycast/"
 
 step "Little Snitch config file"
-echo "Open Little Snitch > File > Restore from Backup… and load the file located at $DOTFILES/Apps/Little_Snitch/"
+echo "Open Little Snitch > File > Restore from Backup… and load the file located at $DOTFILES/apps/Little_Snitch/"
 
 ##############################################
 chapter "Directories"
