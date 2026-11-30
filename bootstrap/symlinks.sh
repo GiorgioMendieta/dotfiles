@@ -73,8 +73,9 @@ curl -fsSL -o "$HOME/.config/btop/themes/catppuccin_mocha.theme" https://github.
 
 echo "Setting ghostty config and themes"
 # Create a symlink to the actual config file to be opened by ghostty (Cmd + ,)
-link_dotfile "$DOTFILES/apps/ghostty/config" "$HOME/.config/ghostty/config"
-link_dotfile "$DOTFILES/apps/ghostty/config" "$HOME/Library/Application Support/com.mitchellh.ghostty/config"
+# More info: https://ghostty.org/docs/config#file-location
+link_dotfile "$DOTFILES/apps/ghostty/config.ghostty" "$HOME/.config/ghostty/config.ghostty"
+# link_dotfile "$DOTFILES/apps/ghostty/config" "$HOME/Library/Application Support/com.mitchellh.ghostty/config"
 # Themes
 mkdir -p "$HOME/.config/ghostty/themes"
 curl -fsSL -o "$HOME/.config/ghostty/themes/catppuccin_latte.conf" https://github.com/catppuccin/ghostty/raw/main/themes/catppuccin-latte.conf
