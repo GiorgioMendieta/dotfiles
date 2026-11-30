@@ -168,7 +168,7 @@ fi
 
 # Remove quarantine flag (macOS)
 unquarantine() {
-    xattr -r -d com.apple.quarantine /Applications/$1.app
+    sudo xattr -r -d com.apple.quarantine $1
 }
 
 # ------------------------------------------------------------------------------
@@ -259,7 +259,7 @@ fi
 # ** + tab to search for files
 source <(fzf --zsh)
 
-alias tldr='tldr --list | fzf --preview "tldr --color=always {1}" --preview-window=right,60% | xargs tldr'
+alias tldrf='tldr --list | fzf --preview "tldr --color=always {1}" --preview-window=right,60% | xargs tldr'
 
 # Show files (ls) after changing directory (cd)
 cd() {
