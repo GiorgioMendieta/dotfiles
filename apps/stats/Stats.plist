@@ -22,40 +22,64 @@
 	<integer>1</integer>
 	<key>Battery_mini_position</key>
 	<integer>4</integer>
+	<key>Battery_notifications_high</key>
+	<string>0.95</string>
+	<key>Battery_notifications_low</key>
+	<string>0.25</string>
 	<key>Battery_oneView</key>
 	<false/>
 	<key>Battery_processes</key>
 	<integer>5</integer>
 	<key>Battery_widget</key>
 	<string>battery</string>
+	<key>CPU_barChart_position</key>
+	<integer>4</integer>
 	<key>CPU_eCoresColor</key>
 	<string>secondBlue</string>
+	<key>CPU_label_position</key>
+	<integer>2</integer>
 	<key>CPU_lineChartHistory</key>
 	<integer>60</integer>
 	<key>CPU_lineChartScale</key>
 	<string>linear</string>
+	<key>CPU_lineChart_position</key>
+	<integer>3</integer>
+	<key>CPU_mini_alignment</key>
+	<string>left</string>
+	<key>CPU_mini_position</key>
+	<integer>0</integer>
+	<key>CPU_notifications_totalLoad_state</key>
+	<true/>
 	<key>CPU_pCoresColor</key>
 	<string>secondPurple</string>
+	<key>CPU_pieChart_position</key>
+	<integer>1</integer>
 	<key>CPU_processes</key>
 	<integer>5</integer>
+	<key>CPU_tachometer_position</key>
+	<integer>5</integer>
 	<key>CPU_updateInterval</key>
-	<integer>2</integer>
+	<integer>3</integer>
 	<key>CPU_updateTopInterval</key>
-	<integer>2</integer>
+	<integer>3</integer>
+	<key>CPU_widget</key>
+	<string>mini</string>
+	<key>Clock_label_position</key>
+	<integer>1</integer>
 	<key>Clock_list</key>
 	<data>
-	W3sidHoiOiJsb2NhbCIsImNhbGVuZGFyIjoiZ3JlZ29yaWFuIiwiZW5hYmxlZCI6ZmFs
-	c2UsIm5hbWUiOiJMb2NhbCB0aW1lIiwiZm9ybWF0IjoiSEg6bW06c3MiLCJpZCI6IkIz
-	MUY1RkIyLUVGRTItNERBMS1CQjU1LUIwNDcyNDlCQUU2RSJ9LHsidHoiOiJBbWVyaWNh
-	XC9NZXhpY29fQ2l0eSIsImNhbGVuZGFyIjoiZ3JlZ29yaWFuIiwiZW5hYmxlZCI6dHJ1
-	ZSwibmFtZSI6IkFncyDwn4ey8J+HvSIsImZvcm1hdCI6IkhIOm1tIiwiaWQiOiI1REQz
-	MjhENy1CQUY3LTRDNUUtQUQ3QS0wMzA0MzUyOEU4NDAifSx7InR6IjoiQXNpYVwvVG9r
-	eW8iLCJjYWxlbmRhciI6ImdyZWdvcmlhbiIsImVuYWJsZWQiOmZhbHNlLCJuYW1lIjoi
-	VG9reW8g8J+Hr/Cfh7UiLCJmb3JtYXQiOiJISDptbSIsImlkIjoiRERCMzVGOTUtNkRG
-	NS00RjlBLUFBNzAtQzU0MDA1OTA1NTEyIn0seyJ0eiI6IjgiLCJjYWxlbmRhciI6Imdy
-	ZWdvcmlhbiIsImVuYWJsZWQiOmZhbHNlLCJuYW1lIjoiQmFsaSDwn4eu8J+HqSIsImZv
-	cm1hdCI6IkhIOm1tIiwiaWQiOiI0NTQ3Qzc1RC1FNjE2LTQzMUUtQUI5MS01RjIxMkNB
-	MkZBOEUifV0=
+	W3siY2FsZW5kYXIiOiJncmVnb3JpYW4iLCJuYW1lIjoiTG9jYWwgdGltZSIsImZvcm1h
+	dCI6IkhIOm1tOnNzIiwiaWQiOiJCMzFGNUZCMi1FRkUyLTREQTEtQkI1NS1CMDQ3MjQ5
+	QkFFNkUiLCJlbmFibGVkIjpmYWxzZSwidHoiOiJsb2NhbCJ9LHsiY2FsZW5kYXIiOiJn
+	cmVnb3JpYW4iLCJuYW1lIjoiQWdzIPCfh7Lwn4e9IiwiZm9ybWF0Ijoi8J+HsvCfh70g
+	SEg6bW0iLCJpZCI6IjVERDMyOEQ3LUJBRjctNEM1RS1BRDdBLTAzMDQzNTI4RTg0MCIs
+	ImVuYWJsZWQiOnRydWUsInR6IjoiQW1lcmljYVwvTWV4aWNvX0NpdHkifSx7ImNhbGVu
+	ZGFyIjoiZ3JlZ29yaWFuIiwibmFtZSI6IlRva3lvIPCfh6/wn4e1IiwiZm9ybWF0Ijoi
+	SEg6bW0iLCJpZCI6IkREQjM1Rjk1LTZERjUtNEY5QS1BQTcwLUM1NDAwNTkwNTUxMiIs
+	ImVuYWJsZWQiOmZhbHNlLCJ0eiI6IkFzaWFcL1Rva3lvIn0seyJjYWxlbmRhciI6Imdy
+	ZWdvcmlhbiIsIm5hbWUiOiJCYWxpIPCfh67wn4epIiwiZm9ybWF0IjoiSEg6bW0iLCJp
+	ZCI6IjQ1NDdDNzVELUU2MTYtNDMxRS1BQjkxLTVGMjEyQ0EyRkE4RSIsImVuYWJsZWQi
+	OmZhbHNlLCJ0eiI6IjgifV0=
 	</data>
 	<key>Clock_ntpSync</key>
 	<false/>
@@ -65,24 +89,93 @@
 	<string>automatic</string>
 	<key>Clock_sensors_monospacedFont</key>
 	<false/>
+	<key>Clock_stack_position</key>
+	<integer>0</integer>
 	<key>Clock_state</key>
 	<true/>
+	<key>Clock_widget</key>
+	<string>sensors</string>
 	<key>CombinedModules</key>
+	<false/>
+	<key>Disk_barChart_position</key>
+	<integer>2</integer>
+	<key>Disk_label_position</key>
+	<integer>5</integer>
+	<key>Disk_memory_position</key>
+	<integer>3</integer>
+	<key>Disk_mini_position</key>
+	<integer>6</integer>
+	<key>Disk_networkChart_position</key>
+	<integer>4</integer>
+	<key>Disk_oneView</key>
+	<false/>
+	<key>Disk_pieChart_position</key>
+	<integer>1</integer>
+	<key>Disk_pie_chart_label</key>
 	<false/>
 	<key>Disk_processes</key>
 	<integer>5</integer>
+	<key>Disk_reverseOrder</key>
+	<false/>
+	<key>Disk_speed_downloadColor</key>
+	<string>secondBlue</string>
+	<key>Disk_speed_monochrome</key>
+	<false/>
+	<key>Disk_speed_position</key>
+	<integer>0</integer>
+	<key>Disk_speed_uploadColor</key>
+	<string>custom:#FF00DAFF</string>
+	<key>Disk_speed_valueColor</key>
+	<string>none</string>
 	<key>Disk_state</key>
 	<false/>
+	<key>Disk_text_position</key>
+	<integer>7</integer>
+	<key>Disk_widget</key>
+	<string>speed</string>
 	<key>F3BE2B86-F039-4D77-82CA-335B2ECBF5BE_details</key>
 	<true/>
 	<key>GPU_state</key>
 	<false/>
+	<key>GPU_updateInterval</key>
+	<integer>5</integer>
+	<key>LaunchAtLoginNext</key>
+	<true/>
+	<key>Macintosh HD_file:///_usedSpace</key>
+	<true/>
+	<key>NSColorPanelMode</key>
+	<string>1</string>
+	<key>NSColorPickerPreferredRGBEntryMode</key>
+	<integer>2</integer>
+	<key>NSColorPickerSlidersDefaults</key>
+	<string>1</string>
 	<key>NSNavPanelExpandedSizeForSaveMode</key>
 	<string>{904, 525}</string>
 	<key>NSNavPanelExpandedStateForSaveMode</key>
 	<true/>
-	<key>NSStatusItem Preferred Position Battery_battery</key>
-	<real>565</real>
+	<key>NSOSPLastRootDirectory</key>
+	<data>
+	Ym9va/gCAAAAAAUQQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+	AAAAAAAAAAAAAAAAANgBAAAEAAAAAwMAAAAAACAFAAAAAQEAAFVzZXJzAAAABwAAAAEB
+	AABnaW9yZ2lvAAkAAAABAQAALmRvdGZpbGVzAAAABAAAAAEBAABBcHBzBQAAAAEBAABz
+	dGF0cwAAABQAAAABBgAAEAAAACAAAAAwAAAARAAAAFAAAAAIAAAABAMAAC1DAAAAAAAA
+	CAAAAAQDAABJKwQAAAAAAAgAAAAEAwAAck4LAAAAAAAIAAAABAMAAG5gQQAAAAAACAAA
+	AAQDAACNSG0CAAAAABQAAAABBgAAfAAAAIwAAACcAAAArAAAALwAAAAIAAAAAAQAAEHH
+	8PRo3tmUGAAAAAECAAACAAAAAAAAAA8AAAAAAAAAAAAAAAAAAAAAAAAAAQUAAAgAAAAE
+	AwAAAwAAAAAAAAAEAAAAAwMAAPUBAAAIAAAAAQkAAGZpbGU6Ly8vDAAAAAEBAABNYWNp
+	bnRvc2ggSEQIAAAABAMAAABQoRtzAAAACAAAAAAEAABBx+nHwQAAACQAAAABAQAAMzhC
+	OThBNEMtMEY2RS00MENCLUE1QkQtNEI0RDE2MTY5Q0EzGAAAAAECAACBAAAAAQAAAO8T
+	AAABAAAAAAAAAAAAAAABAAAAAQEAAC8AAADYAAAA/v///wEAAAAAAAAAEQAAAAQQAABg
+	AAAAAAAAAAUQAADMAAAAAAAAABAQAAD4AAAAAAAAAEAQAADoAAAAAAAAAAIgAADMAQAA
+	AAAAAAUgAAA8AQAAAAAAABAgAABMAQAAAAAAABEgAACAAQAAAAAAABIgAABgAQAAAAAA
+	ABMgAABwAQAAAAAAACAgAACsAQAAAAAAADAgAAAYAQAAAAAAAAHAAAAgAQAAAAAAABHA
+	AAAgAAAAAAAAABLAAAAwAQAAAAAAAAHQAAAYAQAAAAAAABDQAAAEAAAAAAAAAA==
+	</data>
+	<key>NSSplitView Subview Frames NSColorPanelSplitView</key>
+	<array>
+		<string>0.000000, 0.000000, 266.000000, 300.000000, NO, NO</string>
+		<string>0.000000, 320.000000, 266.000000, 99.000000, NO, NO</string>
+	</array>
 	<key>NSStatusItem Preferred Position CPU</key>
 	<real>825</real>
 	<key>NSStatusItem Preferred Position Clock</key>
@@ -91,6 +184,11 @@
 	<real>699</real>
 	<key>NSStatusItem Preferred Position RAM</key>
 	<real>774</real>
+	<key>NSToolbar Configuration com.apple.NSColorPanel</key>
+	<dict>
+		<key>TB Is Shown</key>
+		<true/>
+	</dict>
 	<key>NSToolbar Configuration eu.exelban.Stats.Settings.Toolbar</key>
 	<dict>
 		<key>TB Display Mode</key>
@@ -102,38 +200,74 @@
 		<key>TB Size Mode</key>
 		<integer>1</integer>
 	</dict>
+	<key>NSWindow Frame NSColorPanel</key>
+	<string>0 110 266 366 0 0 1512 949 </string>
 	<key>NSWindow Frame eu.exelban.Stats.Settings.WindowFrame</key>
-	<string>345 146 907 747 0 0 1512 949 </string>
+	<string>1132 -905 720 747 574 -982 1512 948 </string>
+	<key>Network_ICMPHost</key>
+	<string></string>
 	<key>Network_downloadColor</key>
 	<string>secondBlue</string>
+	<key>Network_label_position</key>
+	<integer>2</integer>
+	<key>Network_networkChart_position</key>
+	<integer>3</integer>
+	<key>Network_notifications_publicIP_state</key>
+	<false/>
+	<key>Network_processes</key>
+	<integer>5</integer>
+	<key>Network_publicIPRefreshInterval</key>
+	<string>hour</string>
 	<key>Network_speed_downloadColor</key>
-	<string>secondBlue</string>
+	<string>custom:#5CB0FFFF</string>
 	<key>Network_speed_icon</key>
 	<string>arrows</string>
+	<key>Network_speed_iconAlignment</key>
+	<string>left</string>
 	<key>Network_speed_iconColor</key>
 	<string>constant</string>
+	<key>Network_speed_position</key>
+	<integer>0</integer>
 	<key>Network_speed_uploadColor</key>
-	<string>secondPurple</string>
+	<string>custom:#F2A1FFFF</string>
+	<key>Network_speed_valueAlignment</key>
+	<string>right</string>
 	<key>Network_speed_valueColor</key>
 	<string>constant</string>
+	<key>Network_state</key>
+	<false/>
+	<key>Network_state_position</key>
+	<integer>4</integer>
+	<key>Network_text_position</key>
+	<integer>1</integer>
 	<key>Network_uploadColor</key>
 	<string>secondPurple</string>
+	<key>Network_widget</key>
+	<string>speed</string>
+	<key>Network_widgetActivationThreshold</key>
+	<integer>5</integer>
+	<key>Network_widgetActivationThresholdSize</key>
+	<string>KB</string>
+	<key>Network_widgetActivationThresholdState</key>
+	<true/>
 	<key>RAM_barChart_position</key>
-	<integer>3</integer>
+	<integer>4</integer>
 	<key>RAM_compressedColor</key>
 	<string>secondPurple</string>
 	<key>RAM_label_position</key>
-	<integer>1</integer>
-	<key>RAM_lineChart_position</key>
 	<integer>2</integer>
+	<key>RAM_lineChart_position</key>
+	<integer>3</integer>
 	<key>RAM_memory_position</key>
 	<integer>5</integer>
 	<key>RAM_mini_alignment</key>
 	<string>left</string>
 	<key>RAM_mini_position</key>
 	<integer>0</integer>
+	<key>RAM_notifications_pressure_state</key>
+	<true/>
 	<key>RAM_pieChart_position</key>
-	<integer>4</integer>
+	<integer>1</integer>
 	<key>RAM_processes</key>
 	<integer>5</integer>
 	<key>RAM_state_position</key>
@@ -142,8 +276,26 @@
 	<integer>6</integer>
 	<key>RAM_text_position</key>
 	<integer>7</integer>
+	<key>RAM_updateInterval</key>
+	<integer>5</integer>
+	<key>RAM_updateTopInterval</key>
+	<integer>5</integer>
 	<key>RAM_widget</key>
 	<string>mini</string>
+	<key>SSD_bar_chart_box</key>
+	<true/>
+	<key>SSD_bar_chart_color</key>
+	<string>utilization</string>
+	<key>SSD_bar_chart_frame</key>
+	<false/>
+	<key>SSD_bar_chart_label</key>
+	<true/>
+	<key>SSD_network_chart_box</key>
+	<false/>
+	<key>SSD_network_chart_frame</key>
+	<false/>
+	<key>SSD_network_chart_reverseOrder</key>
+	<false/>
 	<key>Sensors_sensor</key>
 	<string>Average CPU</string>
 	<key>Sensors_state</key>
@@ -222,13 +374,19 @@
 	<integer>0</integer>
 	<key>stack_Tokyo 🇯🇵_index</key>
 	<integer>1</integer>
+	<key>support_pending</key>
+	<false/>
+	<key>support_pending_ts</key>
+	<integer>1793613427</integer>
+	<key>support_ts</key>
+	<integer>1793613427</integer>
 	<key>update-interval</key>
 	<string>At start</string>
 	<key>updater_check_ts</key>
-	<integer>1781631982</integer>
+	<integer>1795452913</integer>
 	<key>updater_install_ts</key>
-	<integer>1781627507</integer>
+	<integer>1785769328</integer>
 	<key>version</key>
-	<string>3.0.3</string>
+	<string>3.1.1</string>
 </dict>
 </plist>
