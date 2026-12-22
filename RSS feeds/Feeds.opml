@@ -176,6 +176,11 @@
                 title="DockDoor"
                 type="rss"
                 xmlUrl="https://github.com/ejbills/DockDoor/releases.atom"/>
+            <outline htmlUrl="https://www.raycast.com/changelog"
+                text="Raycast Changelog"
+                title="Raycast Changelog"
+                type="rss"
+                xmlUrl="https://www.raycast.com/changelog/feed.xml"/>
         </outline>
         <outline text="Selfhosted 🛜" title="Selfhosted 🛜">
             <outline htmlUrl="https://github.com/jellyfin/jellyfin/releases"
@@ -228,6 +233,16 @@
                 title="Caddy"
                 type="rss"
                 xmlUrl="https://github.com/caddyserver/caddy/releases.atom"/>
+            <outline htmlUrl="https://github.com/TechnitiumSoftware/DnsServer/releases"
+                text="Technitium DNS"
+                title="Technitium DNS"
+                type="rss"
+                xmlUrl="https://github.com/TechnitiumSoftware/DnsServer/releases.atom"/>
+            <outline htmlUrl="https://github.com/dani-garcia/vaultwarden/releases"
+                text="Vaultwarden"
+                title="Vaultwarden"
+                type="rss"
+                xmlUrl="https://github.com/dani-garcia/vaultwarden/releases.atom"/>
         </outline>
         <outline text="Windows 🖥️" title="Windows 🖥️">
             <outline htmlUrl="https://github.com/sumatrapdfreader/sumatrapdf/releases"
