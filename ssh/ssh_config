@@ -3,7 +3,7 @@
 # Then verify by ssh'ing into the remote host
 
 #Tailscale
-Host ime 
+Host ime
   User dra.carmenorozco
   HostName Imes-Mac-Mini
   UseKeychain yes
@@ -12,12 +12,6 @@ Host ime
 Host imac
   User imelda
   HostName imes-imac
-  UseKeychain yes
-  IdentityFile ~/.ssh/id_ed25519
-
-Host ts-rpi
-  User dietpi
-  HostName raspberrypi
   UseKeychain yes
   IdentityFile ~/.ssh/id_ed25519
 
@@ -61,7 +55,7 @@ Host sorbonne
 ## Raspberry Pi Giorgio
 Host rpi
   User dietpi
-  Hostname 192.168.10.12
+  HostName 192.168.10.11
   AddKeysToAgent yes
   UseKeychain yes
   IdentityFile ~/.ssh/id_ed25519
